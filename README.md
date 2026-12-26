@@ -14,17 +14,19 @@ Enter a name and five marks between 0 and 100. Invalid entries are requested aga
 
 ## Grading
 
-The example thresholds in marks.py are O ≥ 90, A ≥ 75 and B ≥ 50. Lower averages receive Fail. Update GRADE_O, GRADE_A and GRADE_B to match your college's actual grading rules.
+The calculator applies the NPRCET R-2025 NPTEL credit mapping in section 4.8.3 to the average as a demonstration. It uses O from 90, A+ from 80, A from 70, B+ from 60, B from 50 and C from 40. Below 40 it returns U. Actual course grading may use relative grading.
+
+Source https://nprcet.edu.in/assets/pdf/regulation/UG%20-%20B.E-%20Regulations%20R-%202025.pdf#page=9
 
 ## Changes from the starter
 
 - Added validation for non-numeric marks and marks outside 0–100.
-- Made the grade thresholds configurable.
+- Applied the published NPRCET NPTEL credit grade bands.
 - Formatted totals and averages to two decimal places.
 
 ## Test
 
-A sample run with marks 90, 85, 80, 75 and 70 produced a total of 400, an average of 80 and grade A. Invalid input was also rejected.
+Marks 90, 85, 80, 75 and 70 give a total of 400 and an average of 80. The revised mapping returns A+.
 
 ## Credit
 
