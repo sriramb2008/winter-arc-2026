@@ -30,3 +30,9 @@ elif average >= GRADE_B:
     grade = "B"
 else:
     grade = "Fail"
+
+# Part 3: result
+print("Name:", name)
+print(f"Total: {total:.2f} / {len(marks) * 100}")
+print(f"Average: {average:.2f}")
+print("Grade:", grade)
