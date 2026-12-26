@@ -16,7 +16,7 @@ Enter a name and five marks between 0 and 100. Invalid entries are requested aga
 
 The calculator applies the NPRCET R-2025 NPTEL credit mapping in section 4.8.3 to the average as a demonstration. It uses O from 90, A+ from 80, A from 70, B+ from 60, B from 50 and C from 40. Below 40 it returns U. Actual course grading may use relative grading.
 
-Source https://nprcet.edu.in/assets/pdf/regulation/UG%20-%20B.E-%20Regulations%20R-%202025.pdf#page=9
+Source: [NPRCET Regulations](https://nprcet.edu.in/regulation.php), B.E Regulation, UG - B.E- Regulations R-2025, section 4.8.3. The direct PDF link may be unavailable on the college website.
 
 ## Changes from the starter
 
