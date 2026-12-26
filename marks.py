@@ -15,21 +15,25 @@ for i in range(1, 6):
     marks.append(read_mark(i))
 
 # Part 2: calculation
-# Adjust these example thresholds to match your college's grading rules.
-GRADE_O = 90
-GRADE_A = 75
-GRADE_B = 50
+# NPRCET R-2025 NPTEL credit mapping (section 4.8).
+# Regular courses may use relative grading.
 total = sum(marks)
 average = total / len(marks)
 
-if average >= GRADE_O:
+if average >= 90:
     grade = "O"
-elif average >= GRADE_A:
+elif average >= 80:
+    grade = "A+"
+elif average >= 70:
     grade = "A"
-elif average >= GRADE_B:
+elif average >= 60:
+    grade = "B+"
+elif average >= 50:
     grade = "B"
+elif average >= 40:
+    grade = "C"
 else:
-    grade = "Fail"
+    grade = "U"
 
 # Part 3: result
 print("Name:", name)
