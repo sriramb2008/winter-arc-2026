@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3eb">
+  <title>Study Session Log</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="mark" aria-hidden="true">S</span> Study Session Log</div>
+    <span class="badge"><span class="dot"></span> Stored on this device</span>
+  </header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">STUDY TRACKER</p>
+      <h1>Make your study time count.</h1>
+      <p class="lede">Log a session, see your progress, and keep a simple record of what you studied.</p>
+    </section>
+    <section class="stats" aria-label="Study summary">
+      <div class="stat"><span>Total minutes</span><strong id="total">0</strong></div>
+      <div class="stat"><span>Sessions logged</span><strong id="count">0</strong></div>
+      <div class="stat"><span>Average session</span><strong id="average">0 min</strong></div>
+    </section>
+    <div class="workspace">
+      <section class="panel form-panel">
+        <p class="eyebrow">NEW ENTRY</p>
+        <h2>Add a session</h2>
+        <form id="session-form">
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" maxlength="60" placeholder="e.g. Mathematics" required>
+          <div class="fields">
+            <div><label for="date">Date</label><input id="date" name="date" type="date" required></div>
+            <div><label for="minutes">Minutes</label><input id="minutes" name="minutes" type="number" min="1" max="1440" step="1" placeholder="30" required></div>
+          </div>
+          <button class="primary" type="submit">Add session</button>
+        </form>
+        <p id="notice" class="notice" role="status" aria-live="polite"></p>
+        <button id="undo" class="undo" type="button" hidden>Undo removal</button>
+      </section>
+      <section class="panel history-panel">
+        <div class="history-head"><div><p class="eyebrow">YOUR RECORD</p><h2>Session history</h2></div><span id="entry-label" class="pill">0 entries</span></div>
+        <div id="empty" class="empty"><span aria-hidden="true">◷</span><p>No sessions yet.</p><small>Add your first session to see it here.</small></div>
+        <ul id="history" class="history"></ul>
+      </section>
+    </div>
+    <footer>Study Session Log <span>·</span> Your entries stay in this browser.</footer>
+  </main>
+</body>
+</html>
